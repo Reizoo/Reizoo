@@ -59,6 +59,11 @@ conclusion        harmless. productive. do not try to classify.
 ### 04 · Instruments
 
 <p>
+  <em>externally acquired · habitually operated · partially understood instruments</em><br/>
+  <sub>common name: <b>stack</b></sub>
+</p>
+
+<p>
   <img src="https://skillicons.dev/icons?i=java,python,ts,js,cpp,html,css,gradle,git,github,powershell,idea,vscode" />
 </p>
 
@@ -66,9 +71,17 @@ conclusion        harmless. productive. do not try to classify.
 
 ### 05 · Activity readings
 
+<p>
+  <em>involuntarily recorded · irregularly nocturnal · statistically inconclusive activity</em><br/>
+  <sub>common name: <b>commits</b></sub>
+</p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Reizoo&show_icons=true&theme=dark&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reizoo&layout=compact&theme=dark&hide_border=true&langs_count=8" />
+  <img src="https://streak-stats.demolab.com?user=Reizoo&theme=dark&hide_border=true&background=0D1117" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Reizoo&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Reizoo&theme=github_dark" />
 </p>
 
 ---
