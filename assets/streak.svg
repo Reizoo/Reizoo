@@ -3,7 +3,7 @@
 <line x1="165" y1="28" x2="165" y2="170" stroke="#30363D"/>
 <line x1="330" y1="28" x2="330" y2="170" stroke="#30363D"/>
 <g text-anchor="middle">
-  <text x="82.5" y="92" fill="#FFFFFF" font-size="28" font-weight="700">2,586</text>
+  <text x="82.5" y="92" fill="#FFFFFF" font-size="28" font-weight="700">2,613</text>
   <text x="82.5" y="130" fill="#C9D1D9" font-size="14">Contributions</text>
   <text x="82.5" y="152" fill="#8B949E" font-size="12">last 12 months</text>
   <circle cx="247.5" cy="71" r="40" fill="none" stroke="#FFFFFF" stroke-width="5"/>
