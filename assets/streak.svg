@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" font-family="Segoe UI, Ubuntu, sans-serif">
+<rect width="495" height="195" rx="6" fill="#0D1117"/>
+<line x1="165" y1="28" x2="165" y2="170" stroke="#30363D"/>
+<line x1="330" y1="28" x2="330" y2="170" stroke="#30363D"/>
+<g text-anchor="middle">
+  <text x="82.5" y="92" fill="#FFFFFF" font-size="28" font-weight="700">2,514</text>
+  <text x="82.5" y="130" fill="#C9D1D9" font-size="14">Contributions</text>
+  <text x="82.5" y="152" fill="#8B949E" font-size="12">last 12 months</text>
+  <circle cx="247.5" cy="71" r="40" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <text x="247.5" y="81" fill="#FFFFFF" font-size="28" font-weight="700">7</text>
+  <text x="247.5" y="138" fill="#C9D1D9" font-size="14" font-weight="700">Current Streak</text>
+  <text x="247.5" y="160" fill="#8B949E" font-size="12">5 Dec - 11 Dec</text>
+  <text x="412.5" y="92" fill="#FFFFFF" font-size="28" font-weight="700">30</text>
+  <text x="412.5" y="130" fill="#C9D1D9" font-size="14">Longest Streak</text>
+  <text x="412.5" y="152" fill="#8B949E" font-size="12">2 Oct - 31 Oct</text>
+</g>
+</svg>

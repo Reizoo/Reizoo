@@ -77,7 +77,7 @@ conclusion        harmless. productive. do not try to classify.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Reizoo&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" />
+  <img src="./assets/streak.svg" alt="activity" />
 </p>
 
 ---
