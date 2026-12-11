@@ -91,5 +91,5 @@ conclusion        harmless. productive. do not try to classify.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Reizoo&style=flat-square&color=black&label=sightings" alt="sightings" />
+  <img src="https://komarev.com/ghpvc/?username=Reizoo&style=flat-square&color=000000&label=sightings" alt="sightings" />
 </p>
