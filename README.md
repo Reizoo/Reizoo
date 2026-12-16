@@ -50,7 +50,6 @@ conclusion        harmless. productive. do not try to classify.
 - **[Ayugram-Hider](https://github.com/Reizoo/Ayugram-Hider)**: keeps a desktop chat window out of screen recordings and screen shares. One hotkey. Nobody sees it.
 - **[YouTube-Adblocker-Telegram-Control-Panel](https://github.com/Reizoo/YouTube-Adblocker-Telegram-Control-Panel)**: a Chrome extension that skips ads and sponsor segments, remote-controlled from a Telegram bot.
 - **[Telegram-Cleaner](https://github.com/Reizoo/Telegram-Cleaner)**: removes spam accounts from big Telegram groups fast, without tripping the rate limits.
-- **Local business websites**: dozens of concept sites, each designed separately, each with an editor the owner can use from a phone.
 
 > 📂 the rest of the collection is pinned below ⬇ &nbsp;·&nbsp; [full archive →](https://github.com/Reizoo?tab=repositories)
 
