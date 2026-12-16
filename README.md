@@ -29,15 +29,13 @@
 ### 02 · Behavioural notes
 
 ```text
-note 01   02:14   builds a website for a local café. the café did not ask.
-                  a working demo is already online by morning.
-note 02   03:40   writes a C++ tool that hides one window from screen shares.
+note 01   03:40   writes a C++ tool that hides one window from screen shares.
                   uses it daily. explains it to no one.
-note 03   ——      turns a three-minute chore into a forty-minute Python script.
+note 02   ——      turns a three-minute chore into a forty-minute Python script.
                   records this as a success.
-note 04   ——      keeps several Telegram bots alive. checks on them like pets.
-note 05   ——      dislikes how a website behaves. writes a Chrome extension about it.
-note 06   ——      runs modded Java game servers. reason given: "wanted to".
+note 03   ——      keeps several Telegram bots alive. checks on them like pets.
+note 04   ——      dislikes how a website behaves. writes a Chrome extension about it.
+note 05   ——      runs modded Java game servers. reason given: "wanted to".
 
 conclusion        harmless. productive. do not try to classify.
 ```
